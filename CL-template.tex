@@ -1,0 +1,80 @@
+\documentclass[a5paper,12pt]{article}
+\usepackage{url}
+\usepackage{parskip}
+\usepackage{charter}
+
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[bottom=0in,top=0.5in,scale=0.92]{geometry}
+
+\usepackage{tabularx}
+
+\usepackage{enumitem}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+\usepackage{supertabular}
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{10pt}
+
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+\usepackage{fontawesome5}
+% \usepackage{pifont}
+\usepackage{tikz}
+
+\begin{document}
+% Copy this file to <Company>-CL.tex and fill it in. *-CL.tex and *-CL.pdf are ignored by git.
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\multicolumn{2}{@{}X@{}}{
+\begin{minipage}[t]{\linewidth}
+\vspace{-1cm}
+Emad Ehsanrad\\
+Berlin, Germany\\
+\href{https://www.linkedin.com/in/emadehsanrad/}{LinkedIn}\\
+\\
+\today\\
+
+Hiring Manager\\
+Company Name\\
+City, Country\\
+\end{minipage}
+}
+\end{tabularx}
+
+%	SUMMARY
+%----------------------------------------------------------------------------------------
+\vspace{-1cm}
+\section{\large{}}
+
+Dear Hiring Manager,
+
+% 1st par: who you are and why this role at this company
+I am a Software Engineer and Technical Lead, and I am applying for the [Role] position at [Company] because [reason].
+
+% 2nd par: the experience that matches the job ad, with numbers
+At [current or past company], I [what you did], which [result]. My experience with [skills from the job ad] matches your need for [their need].
+
+% 3rd par: thank them
+Thank you for considering my application. I look forward to speaking with you.
+
+Sincerely,\\
+Emad Ehsanrad
+\vspace{-0.5cm}
+
+\end{document}

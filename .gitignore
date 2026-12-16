@@ -304,3 +304,7 @@ TSWLatexianTemp*
 # sample latex files
 Sample*.tex
 sample*.tex
+# Filled-in cover letters stay local (CL-template.tex is the tracked template)
+*-CL.tex
+*-CL.pdf
+CL-template.pdf
